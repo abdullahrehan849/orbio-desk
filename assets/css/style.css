@@ -145,26 +145,16 @@ body.bco{overflow:hidden}
 .bck{font-size:.8rem;font-weight:800;letter-spacing:.16em;color:#9a6f08;margin:0}
 .bcpromo h3{font-size:1.3rem;color:var(--navy);margin:2px 0 6px}.bcpromo p:not(.bck){margin:0 0 16px;color:#33415c}
 .bcpromo .btn{background:#f2c94c;border:0;color:#1a1405;border-radius:99px;padding:11px 32px;font-weight:800;letter-spacing:.02em;box-shadow:0 3px 0 rgba(150,110,20,.3)}.bcpromo .btn:hover{background:#f6d467}
+/* Hero: soft light-white background (no photo) */
+section.hero{position:relative;overflow:hidden;background:radial-gradient(900px 420px at 88% 8%,rgba(186,215,246,.45),rgba(186,215,246,0) 70%),linear-gradient(180deg,#fbfdff 0%,#f1f7fd 100%)}
+.hero>.wrap{position:relative;z-index:1}
+.hero h1{font-size:1.75rem;font-weight:800;color:#06142a}
+.hero h1 .h1b{color:#0f4c9e}
+.hero .lead{color:#06142a;font-weight:600;line-height:1.6}
+.hero .tr{font-weight:700;color:#0f4c9e}
+.hero .tl{font-weight:700;color:#0f4c9e}
+.hero .micro,.hero .sv{color:#06142a}
+@media(max-width:860px){.hero h1{max-width:82%}.hero .lead{max-width:none;font-size:1rem}.hero .tr{max-width:none;gap:6px 16px;font-size:.92rem}.hero .cta .btn{padding:13px 22px;font-size:.95rem}
+section.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:38px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 46C220 6 430 74 680 40S1050 12 1200 40V80H0Z' fill='%23dce9f8'/%3E%3Cpath d='M0 58C260 24 470 78 720 52S1060 30 1200 54V80H0Z' fill='%23eaf2fb'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}}
+@media(min-width:861px){.hero h1{font-size:2.8rem;max-width:11.5em}.hero .lead{font-size:1.1rem;max-width:34em}}
 
-/* hero photo background (image placement only) */
-section.hero{background:linear-gradient(0deg,#fff 0,#fff 30%,rgba(255,255,255,0) 60%),linear-gradient(90deg,rgba(255,255,255,.96) 0,rgba(255,255,255,.9) 42%,rgba(255,255,255,.26) 100%),url(../img/hero-mobile.jpg) right top/auto 62% no-repeat,#fff}
-@media(min-width:861px){section.hero{padding:64px 0 72px;background:linear-gradient(0deg,#fff 0,rgba(255,255,255,0) 14%),linear-gradient(90deg,rgba(255,255,255,.97) 0,rgba(255,255,255,.95) 40%,rgba(255,255,255,.6) 55%,rgba(255,255,255,0) 78%),url(../img/hero-desktop.jpg) right center/cover no-repeat,#fff}.hero h1{max-width:11.5em}}
-/* Our Operations */
-.ops{border-top:1px solid var(--line)}
-.opsg{display:grid;gap:22px;grid-template-columns:1fr;grid-template-areas:"t" "f" "h"}
-.opst{grid-area:t}.opst .eyebrow{margin-bottom:14px}.opst h2:after{display:none}.opst h2{font-size:1.9rem}.hl{color:var(--sky)}.opst .lead{margin-bottom:0}
-.opsf{grid-area:f;margin:0;background:var(--mist);border:1px solid var(--line);border-radius:20px;padding:8px}
-.opsf img{display:block;width:100%;height:auto;border-radius:14px}
-.opsh{grid-area:h;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ot{display:flex;align-items:center;gap:12px;background:#f1f7fd;border:1px solid var(--line);border-radius:14px;padding:14px}
-.ot svg{flex:none}.ot span{font-weight:700;color:var(--navy);line-height:1.25;font-size:.98rem}
-@media(max-width:380px){.ot{flex-direction:column;align-items:flex-start}}
-@media(min-width:861px){.opsg{grid-template-columns:1fr 1.05fr;grid-template-areas:"t f" "h f";gap:28px 56px;align-items:center}.opst h2{font-size:2.5rem}.opsh{align-self:start}}
-
-/* Hero: photo on the right (computer area), smaller two-colour heading on the left */
-.hero h1{font-size:1.75rem;color:#0a1d42;text-shadow:0 0 14px rgba(255,255,255,.95),0 0 4px rgba(255,255,255,.9)}
-.hero h1 .h1b{color:#1556c8}
-section.hero{background:linear-gradient(0deg,#fff 0,#fff 33%,rgba(255,255,255,0) 58%),linear-gradient(90deg,#fff 0,rgba(255,255,255,.95) 22%,rgba(255,255,255,.6) 40%,rgba(255,255,255,0) 66%),url(../img/hero-mobile.jpg) 62px 0/auto 66% no-repeat,#fff}
-.hero .lead,.hero .tr{text-shadow:0 0 8px #fff,0 0 14px rgba(255,255,255,.95)}
-@media(max-width:860px){.hero h1{max-width:82%}.hero .lead{max-width:76%;font-size:1rem}.hero .tr{max-width:92%;gap:6px 16px;font-size:.92rem}.hero .cta .btn{padding:13px 22px;font-size:.95rem}}
-@media(min-width:861px){.hero h1{font-size:2.8rem;max-width:11.5em}section.hero{background:linear-gradient(0deg,#fff 0,rgba(255,255,255,0) 14%),linear-gradient(90deg,#fff 0,rgba(255,255,255,.95) 38%,rgba(255,255,255,.55) 52%,rgba(255,255,255,0) 74%),url(../img/hero-desktop.jpg) right center/cover no-repeat,#fff}}
