@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abdullahrehan849.github.io/orbio-desk/sitemap.xml
+Sitemap: https://desk.orbioltd.co.uk/sitemap.xml
