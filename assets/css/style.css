@@ -155,7 +155,7 @@ section.hero{position:relative;overflow:hidden;background:radial-gradient(900px 
 .hero .tl{font-weight:700;color:#0f4c9e}
 .hero .micro,.hero .sv{color:#06142a}
 @media(max-width:860px){.hero h1{max-width:82%}.hero .lead{max-width:none;font-size:1rem}.hero .tr{max-width:none;gap:6px 16px;font-size:.92rem}.hero .cta .btn{padding:13px 22px;font-size:.95rem}
-section.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:38px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 46C220 6 430 74 680 40S1050 12 1200 40V80H0Z' fill='%23dce9f8'/%3E%3Cpath d='M0 58C260 24 470 78 720 52S1060 30 1200 54V80H0Z' fill='%23eaf2fb'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}}
+}
 @media(min-width:861px){.hero h1{font-size:2.8rem;max-width:11.5em}.hero .lead{font-size:1.1rem;max-width:34em}}
 /* Our Operations section */
 .ops{border-top:1px solid var(--line)}
@@ -167,4 +167,28 @@ section.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3
 .ot{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:#f3f8ff;font-weight:700;color:var(--ink);line-height:1.25;font-size:.95rem}.ot svg{flex:none}.ot span{min-width:0;overflow-wrap:break-word}
 @media(max-width:380px){.ot{padding:10px 8px;gap:7px;font-size:.84rem}.ot svg{width:28px;height:28px}}
 @media(min-width:861px){.opsg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"t f" "h f";gap:24px 48px;align-items:center}.opst{align-self:end}.opsh{align-self:start}}
+/* Hero: layout, services card and feature strip */
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+.hcard{display:none}
+.hi{flex:none;width:44px;height:44px;border-radius:12px;background:var(--mist);color:var(--blue);display:inline-flex;align-items:center;justify-content:center}
+.hstrip{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(21,74,154,.1);position:relative}
+.hs{display:flex;align-items:center;gap:12px;padding:16px 14px}
+.hs:nth-child(odd){border-right:1px solid var(--line)}.hs:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.hs b{display:block;font-size:1rem;color:var(--navy);line-height:1.25}.hs span:not(.hi){display:block;font-size:.9rem;color:#2d3b57;line-height:1.35;margin-top:2px}
+.hcard{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 44px rgba(21,74,154,.14);padding:22px 22px 18px;position:relative;z-index:1}
+.hct{font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--blue);margin:0 0 12px;display:flex;align-items:center;gap:8px}.hct:before{content:"";width:9px;height:9px;border-radius:50%;background:#2fbf71}
+.hcard ul{list-style:none;margin:0;padding:0}.hcard li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #e3edf5}.hcard li:first-child{border-top:0}
+.hcard li b{display:block;font-size:1.02rem;color:var(--navy);line-height:1.25}.hcard li span:not(.hi){display:block;font-size:.9rem;color:#2d3b57;margin-top:2px}
+.hcs{margin:12px 0 0;padding-top:12px;border-top:1px solid #e3edf5;font-size:.85rem;color:#2d3b57;font-weight:600}
+.hero h1{font-size:1.9rem;max-width:none}
+@media(min-width:861px){.hero h1{font-size:3rem;max-width:none}.hgrid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px}.hcard{display:block}.hstrip{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px}.hs{padding:18px 20px}.hs:nth-child(odd){border-right:0}.hs:nth-child(-n+2){border-bottom:0}.hs+.hs{border-left:1px solid var(--line)}}
+/* Text: larger, clearer headings and small text */
+h2{font-size:1.75rem}h3{font-size:1.12rem}
+@media(min-width:861px){h2{font-size:2.4rem}}
+.eyebrow{font-size:.78rem;margin-bottom:12px}
+.lead{font-size:1.1rem}.card p{font-size:1rem}.cap{font-size:.9rem;opacity:.9}.fnote{font-size:.9rem}
+.pills span{font-size:.92rem}.sv{font-size:.85rem}.stats span{font-size:.82rem}.tag{font-size:.8rem}
+.hrs{font-size:.95rem}.best{font-size:.88rem}.free{font-size:.84rem}.badge{font-size:.78rem}.plan li{font-size:1rem}
+.trust ul{font-size:.95rem}.micro{font-size:.95rem}label{font-size:.95rem}summary{font-size:1.05rem}details p{font-size:1rem}
+footer .cp{font-size:1rem}.top{font-size:.86rem}.report{font-size:.95rem}.desk .row{font-size:.95rem}
 
