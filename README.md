@@ -15,6 +15,7 @@ privacy.html cookies.html terms.html dpa.html complaints.html   Legal pages
 assets/css/style.css      All styling
 assets/js/main.js         Menu, daily shift report, sticky CTA, exit-intent popup, Web3Forms form
 assets/card/index.html  Interactive digital business card (opens in a pop-up from the home page)
+assets/img/og-hero.jpg  Image shown when the link is shared (WhatsApp, Facebook, LinkedIn, iMessage)
 assets/img/               Monitoring photo (lazy loaded) and favicon
 assets/audio/   Three call samples (booking-sample-01 to 03, .mp3)
 sitemap.xml, site.webmanifest, robots.txt, .well-known/security.txt, .nojekyll, LICENSE, .gitignore
