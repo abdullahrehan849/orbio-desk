@@ -319,9 +319,18 @@ section.hero{overflow:hidden;overflow:clip}
 .sgt h2{margin-bottom:.4em}.sgt .lead{margin:0}
 .cdl{list-style:none;margin:26px auto 0;padding:0;display:grid;gap:14px;max-width:960px;text-align:left}
 .cdl li{display:flex;gap:12px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 16px;font-weight:600;font-size:1.02rem;line-height:1.55;color:var(--ink)}
-.ck{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center}
-.ck svg{width:18px;height:18px}
+.cki{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center}
+.cki svg{width:18px;height:18px}
 .cdk{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:20px 0 0;font-size:.95rem}.cdk a{color:var(--blue);font-weight:700;text-decoration:underline}
 @media(min-width:861px){.cdl{grid-template-columns:repeat(3,minmax(0,1fr))}.cdl li{flex-direction:column;gap:12px;padding:20px}.sgw{gap:28px;align-items:center}}
 @media(max-width:560px){.sgw{flex-direction:column;gap:14px}}
+/* UK accessibility: skip link, three tiles */
+.skip{position:absolute;left:-9999px;top:8px;z-index:200;background:#fff;color:var(--blue);padding:10px 16px;border-radius:6px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.skip:focus{left:12px}
+.opsh .ot:nth-child(3):last-child{grid-column:1/-1}
+@media(min-width:861px){.opsh{grid-template-columns:repeat(3,minmax(0,1fr))}.opsh .ot:nth-child(3):last-child{grid-column:auto}}
 
+.legalcards{grid-template-columns:minmax(0,520px)!important;justify-content:center}
+#legal .legalcards{grid-template-columns:minmax(0,560px);justify-content:center}#legal .card{text-align:center}
+/* calculator: the amounts inside the figures keep the same size as the £ sign */
+.cc b span,.cs span{font:inherit;color:inherit;letter-spacing:inherit;display:inline;margin:0}
